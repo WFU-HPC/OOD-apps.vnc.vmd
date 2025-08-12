@@ -1,0 +1,12 @@
+---
+name: VMD
+category: Interactive Apps
+subcategory: "02. Physics, Biophysics, and Chemistry"
+role: batch_connect
+description: |
+  VMD is designed for modeling, visualization, and analysis of biological
+  systems such as proteins, nucleic acids, lipid bilayer assemblies, etc. It may
+  be used to view more general molecules, as VMD can read standard Protein Data
+  Bank (PDB) files and display the contained structure.
+tile:
+  sub_caption: ""
